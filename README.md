@@ -62,6 +62,7 @@ My preferred games for android. Because we are all tired of the "pay to win" Goo
 - [Minimal Dungeon RPG](https://play.google.com/store/apps/details?id=com.capplay.mdrpg)
 - [Naroth](https://play.google.com/store/apps/details?id=com.threed.jpct.games.rpg) (First Person)
 - [Wasteland Story: Survival RPG](https://play.google.com/store/apps/details?id=com.LunariteStudio.WastelandStory)
+- [Chronicles of the Early Tang](https://xianliflc.github.io/java_port_games/chutang/index.en.html) (turn-based keypad-phone RPG, fan port, APK download outside Google Play)
 
 ## Squad Management
 - [Vodobanka](https://play.google.com/store/apps/details?id=yio.tro.vodobanka)
